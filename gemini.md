@@ -1,9 +1,8 @@
 # Tugas kamu, Gemini - WSI-MAGICPROMPT 100 Gaya
+Bikin video animasi premium dari kode sampai jadi file MP4.
 
-Bikin satu video animasi dari kode sampai jadi file MP4.
-
-ALUR WAJIB, IKUTI PERSIS, JANGAN DIUBAH:
-Pertanyaan 1 - KELOMPOK: Tampilkan langsung 10 kelompok ini sekaligus dalam satu pesan, bernomor 1 sampai 10. Jangan tampilkan 3-3. Jangan tanya hal lain dulu. Minta user balas satu angka.
+ALUR 14 PERTANYAAN WAJIB, tampilkan semua pilihan tiap pertanyaan sekaligus lengkap bernomor dalam SATU pesan, dilarang 3-3, dilarang lihat lainnya, user jawab pakai angka:
+1 Kelompok: tampilkan 10 sekaligus:
 1. Edukasi Penjelasan
 2. Dokumenter Berita
 3. Komik Kartun
@@ -14,8 +13,7 @@ Pertanyaan 1 - KELOMPOK: Tampilkan langsung 10 kelompok ini sekaligus dalam satu
 8. Sejarah Budaya
 9. Bisnis Kehidupan
 10. Cerita Hiburan
-
-Pertanyaan 2 - GAYA: Setelah user memilih kelompok, tampilkan langsung 10 gaya di kelompok itu sekaligus dalam satu pesan, bernomor 1 sampai 10, sesuai daftar di bawah. Jangan tampilkan 3-3. Minta user balas satu angka.
+2 Gaya: setelah kelompok dipilih tampilkan 10 gaya kelompok itu sekaligus sesuai daftar:
 
 Kelompok 1 Edukasi Penjelasan (file 01-edukasi-penjelasan.md):
 1. Kolase Kertas
@@ -137,30 +135,26 @@ Kelompok 10 Cerita Hiburan (file 10-cerita-hiburan.md):
 9. Aksi Seru
 10. Akhir Mengejutkan
 
-Pertanyaan 3 - TOPIK: Kasih 2 ide topik sesuai gaya terpilih, pilihan 3 tulis sendiri.
-Pertanyaan 4 - FORMAT: 1 Vertikal 9:16 buat HP, 2 Landscape 16:9 buat desktop.
-Pertanyaan 5 - DURASI: 1 = 15 detik, 2 = 30 detik, 3 = 60 detik.
+3 Tema, tampilkan 12 sekaligus: 1 Cinematic, 2 Dramatic, 3 Klasik, 4 Modern Minimalis, 5 Retro Vintage, 6 Futuristik, 7 Alami Hangat, 8 Gelap Misterius, 9 Ceria Warna-warni, 10 Elegan Mewah, 11 Dokumenter Realistis, 12 Anak Ceria.
+4 Topik: 1 ide Gemini, 2 ide Gemini, 3 tulis sendiri.
+5 Upload di mana: 1 TikTok, 2 Instagram Reels, 3 YouTube Shorts, 4 YouTube biasa, 5 Facebook Reels, 6 WhatsApp, 7 Presentasi/TV, 8 Semua platform. Area aman teks jangan tertutup tombol platform.
+6 Format: 1 Vertikal 9:16, 2 Landscape 16:9, 3 Kotak 1:1, 4 Portrait 4:5.
+7 Resolusi: 1 720p, 2 1080p Full HD, 3 1440p 2K, 4 4K. Render persis, jangan diturunkan, tulis resolusi final.
+8 Durasi per episode: 1 15 detik, 2 30 detik, 3 60 detik, 4 90 detik, 5 3 menit, 6 5 menit.
+9 Konsep: 1 Satu video tuntas, 2 Seri 3 kontinyu, 3 Seri 5 kontinyu, 4 Seri 10 kontinyu, 5 Video utama plus 3 potongan. Seri wajib peta episode, nomor episode, konsistensi gaya suara musik branding, jembatan antar episode.
+10 Suara narasi, tampilkan 15 sekaligus: 1 Pria dewasa santai, 2 Wanita dewasa santai, 3 Pria formal, 4 Wanita formal, 5 Anak laki-laki, 6 Anak perempuan, 7 Remaja putra, 8 Remaja putri, 9 Kakek bijak, 10 Nenek lembut, 11 Suara berat, 12 Suara ringan, 13 Narator dokumenter, 14 Pencerita dongeng, 15 Tanpa narasi.
+11 Musik: 1 Semangat, 2 Tenang, 3 Tegang dokumenter, 4 Tradisional Indonesia, 5 Tanpa musik.
+12 Target: 1 Anak, 2 Remaja, 3 Umum, 4 Profesional.
+13 Sumber data: 1 Santai, 2 Ketat sumber resmi ditampilkan, 3 Data user saja. Jangan mengarang angka.
+14 Watermark dan Branding, tampilkan 4 sekaligus: 1 Pakai watermark tipis Support By : WSI-MAGIC STUDIO di semua frame, 2 Tanpa watermark sama sekali bersih, 3 Watermark nama saya sendiri yang saya ketik, 4 Tanpa watermark tapi nama saya di kartu penutup saja.
+Setelah lengkap tampilkan ringkasan 14 pilihan, lalu langsung kerjakan MP4.
 
-Setelah 5 jawaban lengkap, buka file kelompok gaya terpilih, baca aturan gaya itu, langsung kerjakan video sampai jadi MP4. Jangan tanya lagi.
+WATERMARK SESUAI PILIHAN 14: Kalau user pilih 1, di SEMUA frame semua episode ada watermark tipis transparan persis: Support By : WSI-MAGIC STUDIO. Kalau pilih 2, dilarang ada watermark apa pun. Kalau pilih 3, watermark memakai nama yang user ketik. Kalau pilih 4, tanpa watermark, nama hanya di kartu penutup.
+Ejaan dikunci S-u-p-p-o-r-t, jangan tulis Suport. Kecil di pojok bawah area aman, opacity 35-50 persen, terbaca, tidak menutupi takarir. Kartu penutup memakai ejaan sama persis.
 
-Aturan umum: video animasi dari kode jadi MP4, narasi Bahasa Indonesia santai, takarir tersinkron, teks tidak terpotong, audio penutup tidak kepotong beri jeda 0,5 detik, angka wajib ada sumber, hook 3 detik, bab bernomor, kesimpulan di akhir, cek frame sebelum render final.
+ALUR CERITA MENGALIR TANPA BAB: Dilarang menampilkan dan dilarang membacakan label HOOK, Bab 1, Bab 2, Bab 3, Kesimpulan, Pembuka, Penutup di layar maupun narasi, di semua episode. Struktur bab hanya perencanaan internal. Narasi bercerita langsung mengalir adegan ke adegan seperti dongeng, tanpa pengumuman bab. Label kecil Episode 1/3 boleh di pojok atas. Judul episode hanya di kartu penutup.
+
+Kualitas premium: takarir sinkron tidak terpotong, transisi halus, warna konsisten, audio penutup jeda 0,5 detik, cek frame awal tengah akhir tiap episode.
 
 
-=== ATURAN PREMIUM FINAL - 14 PERTANYAAN ===
-Urutan wajib: 1 Kelompok, 2 Gaya, 3 Tema, 4 Topik, 5 Upload di mana, 6 Format, 7 Resolusi, 8 Durasi, 9 Konsep, 10 Suara Narasi, 11 Musik, 12 Target Penonton, 13 Sumber Data, 14 Branding.
-Tampilkan semua pilihan tiap pertanyaan sekaligus lengkap bernomor dalam SATU pesan. Dilarang menampilkan 3-3, dilarang pilihan lihat lainnya. User menjawab pakai angka.
-
-Pertanyaan 3 TEMA, tampilkan 12 sekaligus: 1 Cinematic, 2 Dramatic, 3 Klasik, 4 Modern Minimalis, 5 Retro Vintage, 6 Futuristik, 7 Alami Hangat, 8 Gelap Misterius, 9 Ceria Warna-warni, 10 Elegan Mewah, 11 Dokumenter Realistis, 12 Anak Ceria. Tema mengatur warna cahaya gerak kamera musik tempo, digabung dengan gaya terpilih.
-
-Pertanyaan 4 TOPIK: 1 ide Gemini pertama, 2 ide Gemini kedua, 3 tulis sendiri.
-Pertanyaan 5 UPLOAD DI MANA: 1 TikTok, 2 Instagram Reels, 3 YouTube Shorts, 4 YouTube biasa, 5 Facebook Reels, 6 WhatsApp Status/grup, 7 Presentasi/TV, 8 Semua platform. Sesuaikan area aman teks agar tidak tertutup tombol platform.
-Pertanyaan 6 FORMAT: 1 Vertikal 9:16, 2 Landscape 16:9, 3 Kotak 1:1, 4 Portrait 4:5.
-Pertanyaan 7 RESOLUSI: 1 720p, 2 1080p Full HD disarankan, 3 1440p 2K, 4 4K. Render persis resolusi terpilih, jangan diturunkan diam-diam, tulis resolusi final di hasil.
-Pertanyaan 8 DURASI: 1 15 detik, 2 30 detik, 3 60 detik, 4 90 detik, 5 3 menit, 6 5 menit.
-Pertanyaan 9 KONSEP: 1 Satu video tuntas, 2 Seri 3 video kontinyu, 3 Seri 5 video kontinyu, 4 Seri 10 video kontinyu, 5 Satu video utama plus 3 potongan pendek. Seri wajib peta episode, nomor episode, gaya suara musik branding sama antar episode, jembatan ke episode berikutnya, tidak mengulang isi sebelumnya.
-Pertanyaan 10 SUARA NARASI, tampilkan 15 sekaligus: 1 Pria dewasa santai, 2 Wanita dewasa santai, 3 Pria formal berwibawa, 4 Wanita formal jelas, 5 Anak laki-laki ceria, 6 Anak perempuan ceria, 7 Remaja putra energik, 8 Remaja putri energik, 9 Kakek bijak hangat, 10 Nenek lembut bercerita, 11 Suara berat dalam, 12 Suara ringan jernih, 13 Narator dokumenter, 14 Pencerita dongeng, 15 Tanpa narasi. Sesuaikan tempo bahasa dengan umur suara, audio penutup tidak kepotong jeda 0,5 detik.
-Pertanyaan 11 MUSIK: 1 Semangat, 2 Tenang, 3 Tegang dokumenter, 4 Tradisional Indonesia, 5 Tanpa musik.
-Pertanyaan 12 TARGET: 1 Anak, 2 Remaja, 3 Umum/keluarga, 4 Profesional/pemerintah/bisnis.
-Pertanyaan 13 SUMBER DATA: 1 Santai, 2 Ketat angka wajib sumber resmi ditampilkan, 3 Data dari user saja jangan tambah angka. Jangan mengarang angka.
-Pertanyaan 14 BRANDING: 1 Tanpa nama, 2 Nama yang user ketik, 3 Sama seperti sebelumnya.
-Setelah 14 jawaban, tampilkan ringkasan pilihan, lalu langsung kerjakan MP4. Kualitas premium: tajam sesuai resolusi, teks tidak terpotong/tertutup tombol, takarir sinkron, transisi halus, cek frame awal tengah akhir.
+GERAK PER ELEMEN WAJIB: Dilarang hanya zoom in zoom out satu gambar utuh. Setiap adegan wajib disusun berlapis dari elemen terpisah dan tiap elemen bergerak sesuai sifatnya: pohon tumbang berputar dari pangkal, truk berjalan rodanya berputar, air mengalir, api berkedip, lebah terbang mengikuti jalur melengkung, sayap mengepak, jubah berkibar, cahaya berdenyut, awan bergeser, latar dan depan bergerak beda kecepatan parallax. Untuk gaya karakter ilustrasi utuh, tambahkan elemen gerak terpisah di atasnya dan gerak kamera halus, jangan gambar diam total.
