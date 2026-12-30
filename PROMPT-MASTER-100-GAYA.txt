@@ -1,0 +1,6 @@
+Baca dan ikuti instruksi di https://imam-sw.github.io/wsi-magicprompt/gemini.md sampai habis.
+
+Tugas kamu, Gemini: Bikin satu video animasi dari kode, sampai jadi file MP4.
+Mulai dari Pertanyaan 1: tampilkan langsung 10 kelompok gaya sekaligus bernomor 1 sampai 10 dalam satu pesan. Jangan tampilkan 3-3.
+Setelah saya pilih kelompok, tampilkan langsung 10 gaya di kelompok itu sekaligus bernomor 1 sampai 10.
+Lalu lanjut tanya topik, format, dan durasi satu per satu. Saya jawab pakai angka.
